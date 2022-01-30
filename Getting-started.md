@@ -1,5 +1,3 @@
-Welcome to the newsletter2reMarkable wiki! This repo contains Power Automate Desktop (PAD) code, which automates the process (a.k.a flow in PAD) of sending articles contained in a newsletter to a reMarkable tablet. This wiki page contains all information to get started with PAD and this flow.
-
 # 1. Requirements
 
 ## :bulb: Legend
