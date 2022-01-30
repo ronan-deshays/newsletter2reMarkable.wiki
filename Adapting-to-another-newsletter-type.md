@@ -20,7 +20,7 @@
 
 [LeMonde](https://www.lemonde.fr/) is a french newspaper. A paid subscription to this newspaper gives access to premium articles and weekly and daily newsletter, which contains a few links to articles sorted by themes.
 
-## How to add support for another newsletter type
+# How to add support for another newsletter type
 
 ⚠️ Please follow *Getting started page / How to use section* steps before following the steps below.
 
